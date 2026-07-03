@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Love ❤️</title>
+
+    <link rel="stylesheet" href="ibby.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+<div id="hearts"></div>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Loading Screen -->
+<div id="loader">
+
+    <h1>❤️ Happy Birthday ❤️</h1>
+
+    <h2>Ibby</h2>
+
+    <p>Loading your surprise...</p>
+
+</div>
+
+<!-- Main Website -->
+<div id="website" style="display:none;">
+
+<!-- HOME -->
+
+<section class="page active" id="home">
+
+<h1 class="title">
+Happy Birthday
+</h1>
+
+<h2 class="name">
+Ibby ❤️
+</h2>
+
+<p class="message">
+
+Today isn't just your birthday...
+
+It's the day someone amazing came into this world.
+
+I wanted to give you something different, so I made this little website just for you.
+
+I hope it makes you smile.
+
+</p>
+
+<button onclick="startWebsite()">
+
+Open My Surprise 🎁
+
+</button>
+
+</section>
+
+<!-- PHOTO GALLERY -->
+
+<section class="page" id="gallery">
+
+<h1>
+
+Our Beautiful Memories 📸
+
+</h1>
+
+<div class="gallery">
+
+<img src="ibby.jpg">
+
+<img src="ibby1.jpg">
+
+<img src="ibby2.jpg">
+
+</div>
+
+<p>
+
+Every picture reminds me how lucky I am to know you.
+
+</p>
+
+<button onclick="nextPage('letter')">
+
+Continue ❤️
+
+</button>
+
+</section>
+
+<!-- LOVE LETTER -->
+
+<section class="page" id="letter">
+
+<h1>
+
+A Letter For You 💌
+
+</h1>
+
+<div class="letter">
+
+<p>
+
+Happy Birthday, my beautiful girl.
+
+Meeting you has brought so much happiness into my life.
+
+Your smile makes difficult days easier.
+
+Your voice can brighten my mood.
+
+Your kindness, beauty and personality make you someone I'll always appreciate.
+
+I know I may not always find the perfect words...
+
+But I hope this little surprise shows how much you mean to me.
+
+Thank you for simply being you.
+
+I hope today gives you as much happiness as you've given me.
+
+❤️
+
+</p>
+
+</div>
+
+<button onclick="nextPage('reasons')">
+
+Next ➜
+
+</button>
+
+</section>
+
+<!-- REASONS -->
+
+<section class="page" id="reasons">
+
+<h1>
+
+Reasons I Like You ❤️
+
+</h1>
+
+<div class="cards">
+
+<div class="card">
+😊 Your Smile
+</div>
+
+<div class="card">
+😂 You make me laugh
+</div>
+
+<div class="card">
+💖 You're caring
+</div>
+
+<div class="card">
+🌸 You're beautiful
+</div>
+
+<div class="card">
+✨ You're simply amazing
+</div>
+
+<div class="card">
+❤️ You're YOU
+</div>
+
+</div>
+
+<button onclick="nextPage('proposal')">
+
+One Last Thing...
+
+</button>
+
+</section>
+
+<!-- PROPOSAL -->
+
+<section class="page" id="proposal">
+
+<h1>
+
+One Question...
+
+</h1>
+
+<h2>
+
+Will You Be My Girlfriend? ❤️
+
+</h2>
+
+<div class="buttons">
+
+<button class="yes" onclick="yesAnswer()">
+
+YES ❤️
+
+</button>
+
+<button class="no" id="noBtn">
+
+NO 😅
+
+</button>
+
+</div>
+
+</section>
+
+<!-- FINAL PAGE -->
+
+<section class="page" id="final">
+
+<h1>
+
+🥳 SHE SAID YES!! 🥳
+
+</h1>
+
+<h2>
+
+Happy Birthday My Love ❤️
+
+</h2>
+
+<p>
+
+I promise to keep making you smile.
+
+Thank you for making my life brighter.
+
+Happy Birthday once again.
+
+I Love You ❤️
+
+</p>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
